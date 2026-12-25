@@ -11,4 +11,8 @@ REGISTRATION REQUIREMENTS
 3. Phone Number
 4. Email Address
 5. Age
+<<<<<<< HEAD
 6.Department
+=======
+worked for software tools lab exam
+>>>>>>> feature/updated

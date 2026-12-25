@@ -1,0 +1,6 @@
+STUDENT REGISTRATION SYSTEM
+
+Project Name: Student Registration
+Name: Abel
+
+This project manages student registration information.

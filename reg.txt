@@ -11,3 +11,4 @@ REGISTRATION REQUIREMENTS
 3. Phone Number
 4. Email Address
 5. Age
+6.Department

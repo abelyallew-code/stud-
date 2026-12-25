@@ -4,3 +4,10 @@ Project Name: Student Registration
 Name: Abel
 
 This project manages student registration information.
+REGISTRATION REQUIREMENTS
+
+1. Student Full Name
+2. Student ID
+3. Phone Number
+4. Email Address
+5. Age
